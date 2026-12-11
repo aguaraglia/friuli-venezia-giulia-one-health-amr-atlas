@@ -7,10 +7,10 @@ base delle edizioni Piemonte e Trentino-Alto Adige.
 
 La letteratura pubblicata con localizzazione esplicita in Friuli Venezia Giulia
 è scarsa: molti studi di Udine e di Trieste sono multicentrici e non riportano
-una quota FVG separata. Ne restano 8 inclusi (20 novembre 2026): 4 a Trieste
-(Ospedale di Cattinara, IRCCS Burlo Garofolo e il comune), 1 in provincia di
-Pordenone e 3 a scala regionale. Udine e Gorizia non hanno studi con luogo
-provinciale esplicito.
+una quota FVG separata. Ne restano 9 inclusi (20 novembre 2026, più PMID
+43106727 l'11 dicembre 2026): 4 a Trieste (Ospedale di Cattinara, IRCCS Burlo
+Garofolo e il comune), 1 in provincia di Pordenone e 4 a scala regionale.
+Udine e Gorizia non hanno studi con luogo provinciale esplicito.
 
 L'edizione si appoggia soprattutto ad AR-ISS 2024 (copertura 100%, rete
 regionale, CC BY 4.0) e ad AIFA Open Data 2024, antibatterici J01 (CC BY 4.0).
@@ -20,8 +20,12 @@ contorno regionale):
 
 - AMR umana: 3 elementi, 4 studi (Cattinara, Burlo Garofolo, provincia di
   Pordenone);
-- AMR veterinaria: 1 elemento (allevamenti da latte non localizzati, contorno
-  regionale);
+- AMR veterinaria: 1 elemento e 2 studi, sul contorno regionale (allevamenti
+  da latte non localizzati; 9 isolati di Streptococcus suis sierotipo 9 da
+  suini, 2019-2021, di cui 6 ST123). I tassi di resistenza del paper sono
+  nazionali (Italia vs Spagna): in mappa entra solo il conteggio degli isolati,
+  letto dal campo geo_loc_name dei BioSample NCBI citati nella Data Availability.
+  14 isolati italiani non hanno regione dichiarata;
 - AMR alimentare: nessun elemento;
 - AMR ambientale: nessun elemento (la scheda ARPA FVG non è in mappa);
 - AMR nella fauna selvatica: 1 elemento (comune di Trieste);
@@ -45,7 +49,7 @@ il cruscotto IZSVe e il PDF OsMed sono esclusi: vedi
 `metadata/EXCLUDED_SOURCES.md`.
 
 Il conteggio in homepage e in pubblicazioni legge
-`public/data/literature-catalog.json` (8).
+`public/data/literature-catalog.json` (9).
 
 ## Pagine
 
