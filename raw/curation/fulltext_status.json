@@ -259,5 +259,10 @@
   "how": "EPMC PMC10677708",
   "n": 0,
   "snips": []
+ },
+ "43106727": {
+  "how": "Verifica 2026-12-03 su XML Europe PMC/PMC (PMC13816417, CC BY 4.0) e metadati BioSample citati nella Data Availability. Tabella S1 non scaricata. Conteggio regionale dal CSV dei 164 BioSample, non dai tassi Italia vs Spagna.",
+  "n": 0,
+  "snips": []
  }
 }
