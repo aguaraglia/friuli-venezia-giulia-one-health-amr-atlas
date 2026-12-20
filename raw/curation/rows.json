@@ -120,6 +120,23 @@
   "doi_verified": "si (Crossref 1.00)"
  },
  {
+  "pmid": "43106727",
+  "doi": "10.1155/tbed/1408627",
+  "year": "2026",
+  "first_author": "Massacci",
+  "title": "Genomic Characterization of Streptococcus suis Serotype 9 Sequence Type 123 Reveals Emerging Beta-Lactam Reduced Susceptibility in Italy and Spain.",
+  "sector": "veterinaria_amr",
+  "scale": "regione",
+  "place": "Friuli Venezia Giulia (9 isolati di Streptococcus suis sierotipo 9 da suini con streptococcosi, 2019-2021, di cui 6 ST123 e 3 ST94; nessun allevamento localizzato)",
+  "decision": "include",
+  "reason": "Conteggio regionale separato nei metadati BioSample (geo_loc_name) citati nella Data Availability: 9 isolati da suini in Friuli-Venezia Giulia, 2019-2021, di cui 6 ST123. Licenza CC BY 4.0. I tassi di resistenza del paper restano Italia vs Spagna e non entrano come prevalenza regionale.",
+  "fulltext_check": "Testo integrale Europe PMC/PMC letto (PMC13816417, CC BY 4.0): 166 isolati SS9 clinici, 85 in Italia (2002-2024) e 81 in Spagna (2017-2023); i tassi di ridotta sensibilità ai β-lattamici sono aggregati Italia vs Spagna e la regione non è nel testo. Conteggio FVG sui 164 BioSample citati (PRJNA717238, PRJNA962302, PRJNA604689): geo_loc_name Italy: Friuli-Venezia Giulia, 9 isolati Sus scrofa domesticus SS9, anni 2019-2021 (5 nel 2019, 2 nel 2020, 2 nel 2021), 6 ST123 e 3 ST94. 14 isolati italiani hanno geo_loc_name Italy: unknown. Due isolati italiani dichiarati nel paper non sono nell'elenco di accession (83 Italia nei BioSample).",
+  "pmid_verified": "si",
+  "doi_verified": "si (Crossref VOR, CC BY 4.0 dal 2026-11-28)",
+  "place_not_in_fulltext": true,
+  "geographic_caveat": "Conteggio di isolati, non un tasso né una prevalenza di resistenza regionale. I tassi di resistenza ai β-lattamici del paper sono nazionali (Italia vs Spagna) e non sono disaggregati per regione italiana. La provenienza regionale deriva dai metadati NCBI BioSample (campo geo_loc_name) dei 164 genomi citati nella Data Availability; 14 isolati italiani non hanno regione dichiarata (geo_loc_name «Italy: unknown»). Dei 85 isolati italiani dichiarati nel testo, 2 non compaiono nell'elenco di accession."
+ },
+ {
   "pmid": "20735174",
   "doi": "10.1089/mdr.2010.0016",
   "year": "2010",

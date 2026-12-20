@@ -38,6 +38,7 @@ ORGANISM = {
     "pubmed_30597175": "prevalenza d'uso di antimicrobici e infezioni correlate all'assistenza (PPS ECDC)",
     "pubmed_31881675": "uso di antimicrobici negli allevamenti da latte",
     "pubmed_41599081": "batteri resistenti e geni di resistenza in rondoni (Apus spp.)",
+    "pubmed_43106727": "Streptococcus suis sierotipo 9 da suini con streptococcosi (9 isolati, di cui 6 ST123; conteggio, non un tasso di resistenza)",
 }
 
 def load_json(path: Path) -> dict:
@@ -106,8 +107,16 @@ def main():
         "I rondoni sono migratori: il luogo è quello del campionamento, non dell'acquisizione dei batteri.")
     add("regional", P("24766037", "30597175"), region, "Friuli Venezia Giulia", "regione",
         "Studi su tutta la regione (database amministrativi regionali; tutti gli ospedali per acuti). Il contorno regionale non è un punto di misura.")
-    add("veterinary", P("31881675"), region, "Friuli Venezia Giulia (allevamenti da latte non localizzati)", "regione",
-        "Allevamenti MS e LS tutti in Friuli Venezia Giulia secondo il testo integrale; nessun allevamento localizzato.")
+    add("veterinary", P("31881675", "43106727"), region,
+        "Friuli Venezia Giulia (allevamenti da latte non localizzati; 9 isolati suini di S. suis, 2019-2021)",
+        "regione",
+        "Zuliani et al.: allevamenti da latte MS e LS tutti in Friuli Venezia Giulia secondo il testo integrale; nessun allevamento localizzato. "
+        "Massacci et al.: 9 isolati di Streptococcus suis sierotipo 9 da suini con streptococcosi, raccolti nel 2019-2021 "
+        "(6 ST123 e 3 ST94), attribuiti alla regione dal campo geo_loc_name dei BioSample NCBI citati nella Data Availability; nessun allevamento localizzato.",
+        "Per Massacci et al. 2026 si pubblica solo il conteggio degli isolati, non un tasso di resistenza regionale. "
+        "I tassi di resistenza ai β-lattamici del paper sono nazionali (Italia vs Spagna) e non sono disaggregati per regione italiana. "
+        "La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability; "
+        "14 isolati italiani non hanno regione dichiarata.")
 
     if set(placed) != set(by_id):
         raise SystemExit(f"Copertura incompleta. Mancanti: {sorted(set(by_id)-set(placed))}. Extra: {sorted(set(placed)-set(by_id))}")

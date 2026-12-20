@@ -1,0 +1,165 @@
+accession,title,collection_date,geo_loc_name,isolation_source,serotype,Sequence type,host,MIC_pen
+SAMN64517847,S578,2002,Italy: Emilia-Romagna,,SS9,ST17,Sus scrofa domesticus,0.12
+SAMN64517846,S577,2012,Italy: Emilia-Romagna,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517849,S582,2013,Italy: Emilia-Romagna,,SS9,ST136,Sus scrofa domesticus,0.12
+SAMN34394129,S425,2019,Italy: Friuli-Venezia Giulia,brain,SS9,ST123,Sus scrofa domesticus,
+SAMN64517823,S430,2019,Italy: Friuli-Venezia Giulia,,SS9,ST94,Sus scrofa domesticus,0.25
+SAMN64517825,S436,2019,Italy: Friuli-Venezia Giulia,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517826,S437,2019,Italy: Friuli-Venezia Giulia,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517854,S600,2019,Italy: Friuli-Venezia Giulia,,SS9,ST94,Sus scrofa domesticus,0.12
+SAMN64517830,S494,2020,Italy: Friuli-Venezia Giulia,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517850,S590,2020,Italy: Friuli-Venezia Giulia,,SS9,ST123,Sus scrofa domesticus,1
+SAMN34394142,S593,2021,Italy: Friuli-Venezia Giulia,not collected,SS9,ST123,Sus scrofa domesticus,
+SAMN64517855,S602,2021,Italy: Friuli-Venezia Giulia,,SS9,ST94,Sus scrofa domesticus,1
+SAMN34394139,S580,2002,Italy: Lombardy,lung,SS9,ST1956,Sus scrofa domesticus,
+SAMN34394141,S585,2003,Italy: Lombardy,lung,SS9,ST1956,Sus scrofa domesticus,
+SAMN64517842,S568,2003,Italy: Lombardy,,SS9,ST123,Sus scrofa domesticus,0.12
+SAMN34394138,S579,2005,Italy: Lombardy,brain,SS9,ST16,Sus scrofa domesticus,
+SAMN34394140,S584,2008,Italy: Lombardy,liver,SS9,ST1957,Sus scrofa domesticus,
+SAMN64517844,S573,2008,Italy: Lombardy,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517848,S581,2008,Italy: Lombardy,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517843,S569,2010,Italy: Lombardy,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN34394137,S572,2013,Italy: Lombardy,brain,SS9,ST123,Sus scrofa domesticus,
+SAMN64517811,S146,2017,Italy: Lombardy,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN18490790,S271,2018,Italy: Lombardy,brain,SS9,ST123,Sus scrofa domesticus,
+SAMN34394134,S475,2020,Italy: Lombardy,joint,SS9,ST1953,Sus scrofa domesticus,
+SAMN34394135,S485,2020,Italy: Lombardy,brain,SS9,ST1953,Sus scrofa domesticus,
+SAMN64517833,S511,2020,Italy: Lombardy,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517834,S524,2020,Italy: Lombardy,,SS9,ST124,Sus scrofa domesticus,0.12
+SAMN64517812,S160,2018,Italy: Marche,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517813,S186,2018,Italy: Marche,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517827,S438,2019,Italy: Marche,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517851,S596,2021,Italy: Marche,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517793,S694,2022,Italy: Marche,,SS9,ST1540,Sus scrofa domesticus,0.5
+SAMN64517795,S707,2023,Italy: Marche,,SS9,ST98,Sus scrofa domesticus,"<=0,12"
+SAMN64517799,S786,2023,Italy: Marche,,SS9,ST16,Sus scrofa domesticus,"<=0,12"
+SAMN64517800,S789,2023,Italy: Marche,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517801,S790,2024,Italy: Marche,,SS9,ST94,Sus scrofa domesticus,0.5
+SAMN64517802,S798,2024,Italy: Marche,,SS9,ST16,Sus scrofa domesticus,"<=0,12"
+SAMN64517804,S1172,2024,Italy: Marche,,SS9,ST16,Sus scrofa domesticus,"<=0,12"
+SAMN64517806,S1233,2024,Italy: Marche,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517817,S365,2019,Italy: Molise,,SS9,ST123,Sus scrofa domesticus,2
+SAMN18490763,S136,2017,Italy: Piedmont,spleen,SS9,ST1541,Sus scrofa domesticus,
+SAMN64517810,S129,2017,Italy: Piedmont,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517820,S412,2019,Italy: Piedmont,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517828,S447,2020,Italy: Piedmont,,SS9,ST1540,Sus scrofa domesticus,0.12
+SAMN64517839,S550,2021,Italy: Piedmont,,SS9,ST123,Sus scrofa domesticus,0.25
+SAMN64517840,S551,2021,Italy: Piedmont,,SS9,ST1540,Sus scrofa domesticus,0.5
+SAMN64517853,S599,2021,Italy: Tuscany,,SS9,ST16,Sus scrofa domesticus,0.12
+SAMN64517818,S366,2019,Italy: Umbria,,SS9,ST16,Sus scrofa domesticus,0.12
+SAMN64517819,S411,2019,Italy: Umbria,,SS9,ST16,Sus scrofa domesticus,0.12
+SAMN64517835,S528,2020,Italy: Umbria,,SS9,ST16,Sus scrofa domesticus,0.12
+SAMN64517852,S597,2021,Italy: Umbria,,SS9,ST16,Sus scrofa domesticus,0.12
+SAMN64517794,S705,2022,Italy: Umbria,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517796,S719,2023,Italy: Umbria,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517798,S772,2023,Italy: Umbria,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517803,S960,2024,Italy: Umbria,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517805,S1177,2024,Italy: Umbria,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517807,V3206,2024,Italy: Umbria,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517841,S567,2002,Italy: Veneto,,SS9,ST123,Sus scrofa domesticus,0.12
+SAMN64517845,S575,2010,Italy: Veneto,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517821,S426,2019,Italy: Veneto,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517822,S427,2019,Italy: Veneto,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517824,S435,2019,Italy: Veneto,,SS9,ST123,Sus scrofa domesticus,1
+SAMN34394136,S531,2020,Italy: Veneto,brain,SS9,ST1955,Sus scrofa domesticus,
+SAMN34394143,S601,2020,Italy: Veneto,pericardium,SS9,ST94,Sus scrofa domesticus,
+SAMN64517829,S456,2020,Italy: Veneto,,SS9,ST123,Sus scrofa domesticus,0.25
+SAMN64517836,S530,2020,Italy: Veneto,,SS9,ST1546,Sus scrofa domesticus,0.12
+SAMN64517837,S533,2020,Italy: Veneto,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517838,S547,2021,Italy: Veneto,,SS9,ST1540,Sus scrofa domesticus,0.5
+SAMN64517797,S726,2023,Italy: Veneto,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517831,S502,2003,Italy: unknown,,SS9,ST16,Sus scrofa domesticus,0.12
+SAMN34394130,S499,2004,Italy: unknown,lung,SS9,ST94,Sus scrofa domesticus,
+SAMN34394131,S504,2004,Italy: unknown,brain,SS9,ST123,Sus scrofa domesticus,
+SAMN64517832,S503,2004,Italy: unknown,,SS9,ST16,Sus scrofa domesticus,0.12
+SAMN34394132,S500,2008,Italy: unknown,liver,SS9,ST1954,Sus scrofa domesticus,
+SAMN18490771,S299,2017,Italy: unknown,brain,SS9,ST1540,Sus scrofa domesticus,
+SAMN18490773,S302,2018,Italy: unknown,brain,SS9,ST1540,Sus scrofa domesticus,
+SAMN64517814,S306,2018,Italy: unknown,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517815,S309,2018,Italy: unknown,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517816,S313,2018,Italy: unknown,,SS9,ST123,Sus scrofa domesticus,2
+SAMN34394133,S443,2020,Italy: unknown,brain,SS9,ST123,Sus scrofa domesticus,
+SAMN64517792,S684,2022,Italy: unknown,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517808,V3450,2024,Italy: unknown,,SS9,ST805,Sus scrofa domesticus,0.25
+SAMN64517809,V3486,2024,Italy: unknown,,SS9,ST3182,Sus scrofa domesticus,"<=0,12"
+SAMN64517721,V3340,2018,Spain: Andalusia,,SS9,ST123,Sus scrofa domesticus,0.25
+SAMN64517732,V3350,2019,Spain: Andalusia,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517764,V3235,2020,Spain: Andalusia,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517770,V3240,2022,Spain: Andalusia,,SS9,ST3173,Sus scrofa domesticus,"<0,12"
+SAMN64517771,V3388,2022,Spain: Andalusia,,SS9,ST3173,Sus scrofa domesticus,"<0,12"
+SAMN64517772,V3380,2022,Spain: Andalusia,,SS9,ST3173,Sus scrofa domesticus,"<0,12"
+SAMN64517773,V3384,2022,Spain: Andalusia,,SS9,ST3173,Sus scrofa domesticus,"<0,12"
+SAMN64517711,V3323,2017,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517715,V3334,2018,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517717,V3336,2018,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,"<0,12"
+SAMN64517719,V3339,2018,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,0.25
+SAMN64517775,V3328,2018,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517730,V3231,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517731,V3349,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517733,V3351,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517737,V3354,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,"<0,12"
+SAMN64517738,V3359,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517739,V3360,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517740,V3358,2019,Spain: Aragon,,SS9,ST2402,Sus scrofa domesticus,0.25
+SAMN64517742,V3357,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517743,V3361,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,2
+SAMN64517744,V3362,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517745,V3363,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517746,V3364,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517750,V3367,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517751,V3368,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,"<0,12"
+SAMN64517752,V3369,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517753,V3370,2019,Spain: Aragon,,SS9,ST1822,Sus scrofa domesticus,"<0,12"
+SAMN64517758,V3376,2019,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,"<0,12"
+SAMN64517720,V3233,2020,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,0.25
+SAMN64517763,V3238,2020,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517765,V3236,2021,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,"<0,12"
+SAMN64517741,V3386,2022,Spain: Aragon,,SS9,ST2402,Sus scrofa domesticus,0.25
+SAMN64517777,V3242,2022,Spain: Aragon,,SS9,ST3178,Sus scrofa domesticus,0.5
+SAMN64517778,V3383,2022,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,"<0,12"
+SAMN64517779,V3385,2022,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,"<0,12"
+SAMN64517780,V3243,2022,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,4
+SAMN64517787,V3396,2022,Spain: Aragon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517790,V3399,2023,Spain: Aragon,,SS9,ST3180,Sus scrofa domesticus,"<0,12"
+SAMN64517713,V3332,2018,Spain: Castile and Leon,,SS9,ST16,Sus scrofa domesticus,"<0,12"
+SAMN64517714,V3333,2018,Spain: Castile and Leon,,SS9,ST16,Sus scrofa domesticus,"0,12"
+SAMN64517716,V3335,2018,Spain: Castile and Leon,,SS9,ST16,Sus scrofa domesticus,"<0,12"
+SAMN64517718,V3338,2018,Spain: Castile and Leon,,SS9,ST16,Sus scrofa domesticus,"0,12"
+SAMN64517722,V3343,2018,Spain: Castile and Leon,,SS9,ST123,Sus scrofa domesticus,2
+SAMN64517748,V3365,2019,Spain: Castile and Leon,,SS9,ST1650,Sus scrofa domesticus,1
+SAMN64517785,V3246,2022,Spain: Castile and Leon,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517729,V3348,2018,Spain: Castilla-La Mancha,,SS9,ST1652,Sus scrofa domesticus,"<0,12"
+SAMN64517760,V3378,2019,Spain: Castilla-La Mancha,,SS9,ST16,Sus scrofa domesticus,"<0,12"
+SAMN64517774,V3382,2022,Spain: Castilla-La Mancha,,SS9,ST3177,Sus scrofa domesticus,"<0,12"
+SAMN64517712,V3330,2018,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,2
+SAMN64517726,V3342,2018,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,2
+SAMN64517727,V3379,2019,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517734,V3352,2019,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517735,V3353,2019,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517755,V3372,2019,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517756,V3374,2019,Spain: Catalonia,,SS9,ST3171,Sus scrofa domesticus,"<0,12"
+SAMN64517767,V3237,2021,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517768,V3239,2021,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517769,V3234,2021,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517776,V3241,2022,Spain: Catalonia,,SS9,ST2925,Sus scrofa domesticus,"<0,12"
+SAMN64517781,V3244,2022,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,8
+SAMN64517788,V3398,2022,Spain: Catalonia,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517789,V3247,2023,Spain: Catalonia,,SS9,ST3179,Sus scrofa domesticus,1
+SAMN64517761,V3232,2019,Spain: Extremadura,,SS9,ST3172,Sus scrofa domesticus,0.12
+SAMN64517766,V3327,2018,Spain: Galicia,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517782,V3391,2022,Spain: Galicia,,SS9,ST123,Sus scrofa domesticus,0.25
+SAMN64517791,V3400,2023,Spain: Galicia,,SS9,ST3181,Sus scrofa domesticus,"<0,12"
+SAMN64517784,V3393,2022,Spain: Navarre,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517786,V3245,2022,Spain: Navarre,,SS9,ST16,Sus scrofa domesticus,"<0,12"
+SAMN64517723,V3320,2017,Spain: Valencian Community,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517724,V3324,2017,Spain: Valencian Community,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517747,V3322,2017,Spain: Valencian Community,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517757,V3325,2017,Spain: Valencian Community,,SS9,ST16,Sus scrofa domesticus,"<0,12"
+SAMN64517725,V3387,2022,Spain: Valencian Community,,SS9,ST123,Sus scrofa domesticus,0.25
+SAMN64517736,V3321,2017,Spain: unknown,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517762,V3326,2017,Spain: unknown,,SS9,ST123,Sus scrofa domesticus,0.5
+SAMN64517728,V3344,2018,Spain: unknown,,SS9,ST123,Sus scrofa domesticus,2
+SAMN64517783,V3329,2018,Spain: unknown,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517749,V3366,2019,Spain: unknown,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517754,V3371,2019,Spain: unknown,,SS9,ST123,Sus scrofa domesticus,1
+SAMN64517759,V3377,2019,Spain: unknown,,SS9,ST123,Sus scrofa domesticus,0.25
